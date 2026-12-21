@@ -1,0 +1,34 @@
+<!doctype html><html lang="ja" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Ayush Singh — AI・機械学習エンジニア志望、インド・ラクナウ在住。"><meta name="theme-color" content="#000000"><title>検索パイプラインにおけるリランキングの効果 | Ayush Singh</title><link rel="icon" href="/favicon.svg"><script>(function () {
+  const key = 'portfolio-language';
+  const url = new URL(location.href);
+  const requested = url.searchParams.get('lang');
+  const isJapanese = url.pathname === '/ja' || url.pathname.startsWith('/ja/');
+  const current = isJapanese ? 'ja' : 'en';
+  const valid = value => value === 'en' || value === 'ja';
+  function stored() {
+    try { const value = localStorage.getItem(key); if (valid(value)) return value; } catch {}
+    try { const value = sessionStorage.getItem(key); if (valid(value)) return value; } catch {}
+  }
+  function save(value) {
+    try { localStorage.setItem(key, value); return true; } catch {}
+    try { sessionStorage.setItem(key, value); return true; } catch {}
+    return false;
+  }
+  function browserLanguage() {
+    const languages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    return languages.map(value => String(value || '').toLowerCase().split('-')[0]).find(valid) || 'en';
+  }
+  let desired;
+  if (valid(requested)) {
+    desired = requested;
+    if (save(requested)) url.searchParams.delete('lang');
+  } else {
+    desired = isJapanese ? 'ja' : stored() || browserLanguage();
+  }
+  if (desired !== current) {
+    url.pathname = desired === 'ja' ? '/ja' + url.pathname : url.pathname.slice(3) || '/';
+    location.replace(url.href);
+  } else if (url.href !== location.href) {
+    try { history.replaceState(null, '', url.href); } catch {}
+  }
+})();</script><script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')||'dark'}catch{}</script><link rel="stylesheet" href="/style.css?v=portfolio5"></head><body><a class="skip-link" href="#main">本文へ移動</a><div class="shell"><header class="site-header"><div class="header-top"><a class="brand" href="/ja/"><span class="brand-mark" aria-hidden="true">AS</span> Ayush Singh</a><div class="header-tools"><div class="language-switch" aria-label="言語"><a href="/blog/retrieval-tradeoffs/?lang=en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/ja/blog/retrieval-tradeoffs/?lang=ja" lang="ja" aria-current="true">日本語</a></div><button class="theme-toggle" aria-label="ライトモードに切り替え">☼</button></div></div><nav aria-label="メインナビゲーション"><ul class="nav"><li><a href="/ja/">ホーム</a></li><li><a href="/ja/projects/">プロジェクト</a></li><li><a href="/ja/achievements/">実績</a></li><li><a href="/ja/contributions/">オープンソース</a></li><li><a href="/ja/blog/" aria-current="page">ブログ</a></li><li><a href="/ja/resume/">履歴書</a></li><li><a href="/ja/contact/">お問い合わせ</a></li></ul></nav></header><main id="main" class=""><article class="article prose"><a class="breadcrumb" href="/ja/blog/">ブログへ戻る</a><h1>検索パイプラインにおけるリランキングの効果</h1><p class="meta">下書き · AI支援による記事</p><p class="lead">小規模な論文支援ツールにおける検索品質と計算コストの考察。</p><h2>ベースラインから開始</h2><p>ResearchMate AIでは密ベクトル検索、BM25、ハイブリッド検索、クロスエンコーダーによる再順位付け付きのハイブリッド検索を比較しました。実験の目的は普遍的に最良の手法を決めることではなく、トレードオフを理解することです。</p><h2>結果</h2><p>13問の合成データを用いたCPUベンチマークでは、ハイブリッド検索は11問で期待する情報源を上位3件に取得しました。リランキングを追加すると13問になりましたが、平均検索時間は約22msから616msに増加しました。</p><h2>結果から分かることと限界</h2><p>このテストクエリ群ではリランキングが有効だったことを示唆します。ただしデータセットは小規模で、測定対象は回答の正確性ではなく検索性能です。独立した関連性評価を用いる大規模テストが次の課題です。</p><p><a href="/ja/projects/researchmate-ai/">プロジェクト詳細とベンチマーク表</a></p></article></main><footer class="footer"><div class="position"><span>インド・ラクナウ</span><span aria-hidden="true">·</span><time id="clock" class="clock" aria-label="ラクナウの現地時刻"></time></div><div class="footer-links"><span class="visitor-counter"><span>ユニーク訪問者数</span>: <strong id="visitor-count" aria-live="polite">…</strong></span><span>© 2026 Ayush Singh</span></div></footer></div><script src="/script.js?v=portfolio3" defer></script></body></html>

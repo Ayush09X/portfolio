@@ -1,0 +1,225 @@
+Home	ホーム
+Projects	プロジェクト
+Blog	ブログ
+Notes	ノート
+Contributions	オープンソース
+Achievements	実績
+Résumé	履歴書
+Contact	お問い合わせ
+Open source	オープンソース
+Aspiring AI/ML Engineer · BCA Student	AI・機械学習エンジニア志望 · BCA学生
+Aspiring AI/ML Engineer · BCA AI/ML student	AI・機械学習エンジニア志望 · BCA（AI/ML専攻）
+Unique visitors	ユニーク訪問者数
+Lucknow, India	インド・ラクナウ
+Skip to content	本文へ移動
+Main navigation	メインナビゲーション
+Language	言語
+Switch to light theme	ライトモードに切り替え
+Switch to dark theme	ダークモードに切り替え
+Local time in Lucknow	ラクナウの現地時刻
+Milestones from my academic, engineering and open-source journey.	学業、開発、オープンソース活動における主な実績。
+Hackathon team leadership	ハッカソンでのチームリーダー
+Hackathon project	ハッカソンプロジェクト
+Led the Product Label Scanner prototype, using OCR and LayoutLMv3 with approximately 100 labeled training images.	OCRとLayoutLMv3を用いた商品ラベル読み取りプロトタイプの開発を主導し、約100枚のラベル付き画像で学習を行いました。
+Independent AI/ML experiments	自主的なAI・機械学習実験
+Built ResearchMate AI and documented five experiment sets covering embeddings, chunk size, retrieval, answer quality and performance.	ResearchMate AIを開発し、埋め込み、チャンクサイズ、検索、回答品質、性能に関する5種類の実験を記録しました。
+Open-source contribution	オープンソースへの貢献
+Pull request submitted	プルリクエスト提出済み
+Submitted a BibTeX author fallback and regression test for Kahi plugins; six local tests passed.	Kahi pluginsにBibTeXによる著者名の補完処理と回帰テストを提出し、ローカルで6件のテストが成功しました。
+Bachelor of Arts completed	学士課程（文学系）修了
+March 2026	2026年3月
+Completed a degree in Social Science, Yoga and Psychology before continuing my computing studies.	社会科学、ヨガ、心理学の学士課程を修了し、その後コンピュータ分野の学習を続けています。
+Technical write-ups about projects, experiments, and what I’m learning.	プロジェクト、実験、学習内容についての技術記事。
+What reranking changed in my retrieval pipeline	検索パイプラインにおけるリランキングの効果
+ResearchMate AI · Draft	ResearchMate AI · 下書き
+A small benchmark comparing hybrid retrieval with and without a cross-encoder.	クロスエンコーダーの有無によるハイブリッド検索の小規模ベンチマーク。
+Building a product label extraction prototype	商品ラベル情報抽出プロトタイプの開発
+Project write-up · Draft	プロジェクト記事 · 下書き
+A practical look at OCR, document layout, and small training datasets.	OCR、文書レイアウト、小規模学習データセットについての実践的な考察。
+My first open-source parser contribution	初めてのオープンソース・パーサーへの貢献
+Open source · Draft	オープンソース · 下書き
+A small fallback for missing author metadata in scholarly records.	学術文献で欠落した著者メタデータを補完する小さな変更。
+These sample write-ups are drafted from my project work with AI assistance and are not yet finalized.	これらの記事はプロジェクト経験をもとにAIの支援で作成した下書きであり、未完成です。
+Back to blog	ブログへ戻る
+Draft · AI-assisted write-up	下書き · AI支援による記事
+Recognizing words is only one part of extracting useful information from labels.	文字認識はラベルから有用な情報を抽出する工程の一部にすぎません。
+From text to structured fields	テキストから構造化フィールドへ
+OCR can turn an image into text, but product packaging has irregular layouts and nearby fields that can be confused with one another. LayoutLMv3 makes it possible to model visual and spatial context alongside text.	OCRは画像をテキストへ変換できますが、商品包装のレイアウトは不規則で、近接した項目を取り違えることがあります。LayoutLMv3ではテキストとともに視覚・空間的な文脈をモデル化できます。
+Working with a small dataset	小規模データセットの活用
+Our prototype used roughly 100 labeled images. That helped demonstrate a workflow, but it was not enough to establish reliable generalization across product categories.	プロトタイプでは約100枚のラベル付き画像を使用しました。処理手順の実証には役立ちましたが、異なる商品カテゴリへの汎化性能を確かめるには不十分です。
+Next steps	今後の課題
+More diverse examples, a held-out test split, and per-field extraction metrics would help quantify the limitations.	より多様な事例、独立したテストデータ、項目ごとの抽出評価指標により、限界を定量化できると考えています。
+Project details	プロジェクト詳細
+Handling a missing data field without disrupting existing behavior.	既存の動作を壊さず、欠落したデータ項目を処理する方法。
+The problem	課題
+In the Kahi plugins Scholar parser, author names can be missing from the expected list even when BibTeX author metadata is available.	Kahi pluginsのScholarパーサーでは、BibTeXに著者情報が存在しても、想定されたリストに著者名がない場合があります。
+The approach	アプローチ
+I implemented a BibTeX fallback using pybtex when the author-name list is empty, plus a test for that case. Follow-up changes addressed empty author identifiers so they would not be treated as external identifiers.	著者名リストが空の場合にpybtexを用いてBibTeXから補完する処理とテストを実装しました。追加の変更で、空の著者IDを外部識別子として扱わないようにしました。
+Why small contributions matter	小さな貢献の意義
+A focused change with a reproducible test is a useful way to understand a new repository. The six tests I ran locally passed; this does not mean that the pull request has been accepted or merged.	再現可能なテストを伴う限定的な変更は、新しいリポジトリを理解するのに役立ちます。ローカルで6件のテストが成功しましたが、プルリクエストが承認・マージされたことを意味しません。
+Open-source contributions	オープンソースへの貢献
+A closer look at retrieval quality and cost in a small research-paper assistant.	小規模な論文支援ツールにおける検索品質と計算コストの考察。
+Starting with a baseline	ベースラインから開始
+ResearchMate AI compares dense search, BM25, hybrid retrieval, and hybrid retrieval followed by a cross-encoder. The point of the experiment was to understand the trade-off, not to identify a universally best method.	ResearchMate AIでは密ベクトル検索、BM25、ハイブリッド検索、クロスエンコーダーによる再順位付け付きのハイブリッド検索を比較しました。実験の目的は普遍的に最良の手法を決めることではなく、トレードオフを理解することです。
+Results	結果
+In a 13-question synthetic CPU benchmark, hybrid retrieval found the expected source within the top three results for 11 questions. Adding reranking increased that to 13, but mean query time rose from about 22 ms to 616 ms.	13問の合成データを用いたCPUベンチマークでは、ハイブリッド検索は11問で期待する情報源を上位3件に取得しました。リランキングを追加すると13問になりましたが、平均検索時間は約22msから616msに増加しました。
+What this does and does not show	結果から分かることと限界
+It suggests reranking helped on this particular set of test queries. The dataset is small, and these results measure retrieval rather than answer correctness. Larger tests with independent relevance judgments would be a sensible next step.	このテストクエリ群ではリランキングが有効だったことを示唆します。ただしデータセットは小規模で、測定対象は回答の正確性ではなく検索性能です。独立した関連性評価を用いる大規模テストが次の課題です。
+Project details and benchmark table	プロジェクト詳細とベンチマーク表
+I’m open to internships, research collaborations, open-source work, and conversations about technology.	インターンシップ、共同研究、オープンソース活動、技術に関する交流を歓迎します。
+Email	メール
+Copy email	メールアドレスをコピー
+Open profile	プロフィールを開く
+Availability	活動可能地域
+Based in Lucknow, India. Open to opportunities in India and Japan, remote or on-site as appropriate.	インドのラクナウ在住。インドと日本の機会に関心があり、リモート・現地勤務ともに相談可能です。
+Send an email	メールを送る
+View résumé	履歴書を見る
+My contributions, technical experiments, and progress in public repositories.	公開リポジトリへの貢献、技術実験、活動の進捗。
+Kahi plugins — Scholar parser	Kahi plugins — Scholarパーサー
+Implemented a BibTeX author fallback for missing names, added a regression test, and handled empty author identifiers in follow-up changes.	欠落した著者名をBibTeXで補完する処理と回帰テストを追加し、空の著者IDへの対応も行いました。
+Python · pybtex · Testing	Python · pybtex · テスト
+View my pull requests	プルリクエストを見る
+Fork	フォーク
+Public repository	公開リポジトリ
+Independent project with documented experiments and source code available for inspection.	実験記録とソースコードを公開している自主プロジェクト。
+RAG · Information retrieval	RAG · 情報検索
+View repository	リポジトリを見る
+I’m building experience as an open-source contributor through small, testable changes.	小さく検証可能な変更を通じて、オープンソース活動の経験を積んでいます。
+Open to AI/ML engineering internships	AI・機械学習エンジニアのインターンシップ募集中
+Interested in applied machine learning, AI system development, and open-source collaborations in India and Japan.	インドと日本での応用機械学習、AIシステム開発、オープンソースの共同活動に関心があります。
+Get in touch.	お問い合わせください。
+Back to notes	ノートへ戻る
+Dense retrieval vs. BM25	密ベクトル検索とBM25
+Learning note	学習ノート
+A concise learning note on two ways to retrieve relevant text.	関連テキストを検索する2つの方法についての簡潔なノート。
+Dense search	密ベクトル検索
+Embeddings represent text as vectors, allowing approximate semantic similarity even when query and document use different words.	埋め込みによってテキストをベクトル化し、クエリと文書で異なる単語が使われていても意味的な類似性を比較できます。
+BM25 ranks documents based on term frequency, document frequency, and length normalization. It often works well for exact terms and identifiers.	BM25は単語の出現頻度、文書頻度、文書長の正規化に基づいて文書を順位付けします。正確な用語や識別子の検索に有効な場合があります。
+Question to explore	検討したい疑問
+When does lexical retrieval outperform dense retrieval on scientific terminology, and when is the reverse true?	科学用語の検索では、どのような場合に語彙検索が密ベクトル検索を上回り、またその逆となるのでしょうか。
+A small notebook of concepts I’m studying and questions I want to explore.	学習中の概念や、さらに深く調べたい疑問をまとめたノート。
+Information retrieval	情報検索
+How semantic and lexical matching complement each other.	意味的検索と語彙検索が互いを補完する仕組み。
+Hybrid retrieval and reranking	ハイブリッド検索とリランキング
+Machine learning	機械学習
+Why a fast first-stage retriever and a slower relevance model can work together.	高速な第一段階の検索と、精密な関連性モデルを組み合わせる理由。
+Python fundamentals	Pythonの基礎
+Programming	プログラミング
+A reminder to practice the basics before moving to frameworks.	フレームワークに進む前に基礎を練習するためのメモ。
+A compact study plan for building confidence in Python.	Pythonの基礎力を身につけるための簡潔な学習計画。
+Core topics	主な学習項目
+Variables, numeric types, strings, and input/output.	変数、数値型、文字列、入出力。
+Conditionals and the modulo operator.	条件分岐と剰余演算子。
+Lists, dictionaries, loops, and functions.	リスト、辞書、ループ、関数。
+Exceptions, files, modules, and tests.	例外、ファイル、モジュール、テスト。
+Practice approach	練習方法
+Write small programs, predict the output, debug mistakes, and explain the code without relying on a framework.	小さなプログラムを書き、出力を予測し、エラーを修正し、フレームワークに頼らずコードを説明します。
+An overview of two-stage retrieval.	二段階検索の概要。
+Stage one	第一段階
+Retrieve a small candidate set with dense search, keyword search, or both. This is usually optimized for speed and broad coverage.	密ベクトル検索、キーワード検索、またはその両方で候補集合を取得します。通常は速度と広い網羅性を重視します。
+Stage two	第二段階
+Score candidate documents with a cross-encoder that reads the query and passage together. This can refine ordering at a higher computational cost.	クエリと文章を同時に読むクロスエンコーダーで候補文書を評価します。計算コストは増加しますが順位を改善できます。
+Evaluation	評価
+Recall@k, ranking quality, and latency help quantify whether the additional cost is worthwhile.	Recall@k、順位品質、レイテンシを用いて追加コストに見合う効果があるかを定量化します。
+Things I’ve built, experimented with, and learned from.	開発、実験、学習を通じて取り組んだプロジェクト。
+All	すべて
+Web	Web
+Independent project	自主プロジェクト
+A research-paper reader with retrieval-augmented question answering and source-linked evidence.	検索拡張型の質問応答と情報源へのリンクを備えた論文リーダー。
+Product Label Scanner	商品ラベルスキャナー
+Hackathon	ハッカソン
+A hackathon prototype for extracting structured information from product packaging using OCR and LayoutLMv3.	OCRとLayoutLMv3を用いて商品包装から構造化情報を抽出するハッカソンのプロトタイプ。
+Information Gathering Dashboard	情報収集ダッシュボード
+Prototype	プロトタイプ
+A browser-based prototype for organizing collected information from multiple online sources.	複数のオンライン情報源から収集した情報を整理するブラウザベースのプロトタイプ。
+Web app · Source monitoring	Webアプリ · 情報源モニタリング
+Student Utilities	学生向けユーティリティ
+In development	開発中
+A website exploring practical student tools and file utilities.	学生に役立つツールやファイルユーティリティを試作するウェブサイト。
+Back to projects	プロジェクトへ戻る
+A browser-based prototype for collecting and organizing information from online sources.	オンライン情報源から情報を収集・整理するブラウザベースのプロトタイプ。
+Purpose	目的
+The dashboard was designed to display information from a range of online sources, including news, public forums, and other channels, tailored to an information-gathering scenario.	ニュース、公開フォーラム、その他の情報源を対象に、情報収集の目的に合わせてデータを表示するダッシュボードです。
+Scope	対象範囲
+The work focuses on collection, organization, and a report of gathered information rather than automated AI analysis. It is a working prototype that still needs testing and refinement.	AIによる自動分析ではなく、情報の収集、整理、レポート作成に重点を置いています。動作するプロトタイプですが、さらなるテストと改善が必要です。
+Hackathon team lead · Prototype	ハッカソンチームリーダー · プロトタイプ
+A prototype to recognize and extract structured product information from packaging.	商品包装から製品情報を認識し、構造化データを抽出するプロトタイプ。
+Approach	アプローチ
+The project uses optical character recognition to extract text from packaging images and LayoutLMv3 to learn relationships between text, visual features, and layout.	OCRで包装画像からテキストを抽出し、LayoutLMv3でテキスト、視覚特徴、レイアウト間の関係を学習します。
+My role	担当
+As hackathon team lead, I helped build the prototype and worked on training with approximately 100 labeled images. I explored generic keyword selection to make field extraction more flexible.	ハッカソンのチームリーダーとしてプロトタイプを開発し、約100枚のラベル付き画像で学習に取り組みました。項目抽出を柔軟にするため、汎用的なキーワード選択も検討しました。
+Lessons	学んだこと
+Label images vary in lighting, orientation, typography, and field placement. A small labeled dataset is useful for prototyping, but more examples and careful evaluation are needed before claiming robust real-world performance.	ラベル画像は照明、向き、書体、項目配置が異なります。小規模なラベル付きデータは試作に有用ですが、実環境での堅牢性を主張するにはより多くの例と慎重な評価が必要です。
+Independent AI/ML project	自主AI・機械学習プロジェクト
+A retrieval-augmented research assistant for reading papers and finding supporting evidence.	論文を読み、根拠を検索するための検索拡張型研究支援ツール。
+View source on GitHub	GitHubでソースを見る
+What it does	機能
+The application extracts text from PDFs and lets a reader retrieve supporting passages and ask questions about a paper. The React frontend connects to a FastAPI backend, with evidence linked to document pages.	PDFからテキストを抽出し、論文に関する質問や根拠となる箇所の検索を可能にします。ReactフロントエンドはFastAPIバックエンドと接続し、根拠を文書ページにリンクします。
+Retrieval pipeline	検索パイプライン
+PDF extraction and text chunking.	PDF抽出とテキスト分割。
+Dense embeddings using all-MiniLM-L6-v2 and FAISS.	all-MiniLM-L6-v2とFAISSを用いた密ベクトル埋め込み。
+Keyword search using BM25.	BM25によるキーワード検索。
+Hybrid fusion and optional cross-encoder reranking.	ハイブリッド統合とオプションのクロスエンコーダーによる再順位付け。
+I compared retrieval strategies on a 13-question synthetic CPU benchmark.	13問の合成データを用いたCPUベンチマークで検索戦略を比較しました。
+Strategy	戦略
+Mean query time	平均検索時間
+Dense	密ベクトル検索
+Hybrid	ハイブリッド検索
+Hybrid + reranking	ハイブリッド＋リランキング
+These are project benchmark results on a small synthetic dataset, not generated-answer accuracy or production performance.	これらは小規模な合成データセットにおけるプロジェクトのベンチマーク結果であり、生成回答の正確性や本番環境での性能を示すものではありません。
+What I learned	学んだこと
+Better retrieval can come with significant latency costs. Measuring each component separately helps expose those trade-offs.	検索品質の向上には大幅なレイテンシ増加が伴う場合があります。各処理を個別に測定することで、トレードオフを明確にできます。
+Read the benchmark write-up.	ベンチマーク記事を読む。
+A web development project exploring everyday tools for students.	学生の日常に役立つツールを試作するウェブ開発プロジェクト。
+Current direction	現在の方向性
+The site brings practical browser-based utilities together, including file compression and useful small tools. The project is in development and is not currently published.	ファイル圧縮など、ブラウザで利用できる便利な小規模ツールをまとめたサイトです。現在開発中で、未公開です。
+What I’m exploring	取り組んでいること
+Responsive layouts, clear utility interfaces, and making routine digital tasks easier without unnecessary complexity.	レスポンシブレイアウト、分かりやすい操作画面、日常的な作業をシンプルにする方法を学んでいます。
+Download PDF	PDFをダウンロード（英語）
+Print résumé	履歴書を印刷
+Education	学歴
+Bachelor of Computer Applications (BCA), Artificial Intelligence and Machine Learning	BCA（コンピュータアプリケーション学士）、人工知能・機械学習専攻
+Expected graduation: 2028	卒業予定：2028年
+Bachelor of Arts	文学系学士
+Social Science, Yoga and Psychology	社会科学、ヨガ、心理学
+Completed March 2026	2026年3月修了
+· Independent project	· 自主プロジェクト
+Built a paper-reading assistant using FastAPI, React, PDF extraction, FAISS, BM25, hybrid retrieval, and optional cross-encoder reranking. Compared retrieval configurations on a 13-question synthetic CPU benchmark.	FastAPI、React、PDF抽出、FAISS、BM25、ハイブリッド検索、オプションのクロスエンコーダーを用いた論文支援ツールを開発。13問の合成CPUベンチマークで検索構成を比較しました。
+· Hackathon team lead	· ハッカソンチームリーダー
+Led a prototype for extracting fields from product packaging using OCR and LayoutLMv3. Worked with approximately 100 labeled training images.	OCRとLayoutLMv3を用いて商品包装から項目を抽出するプロトタイプの開発を主導し、約100枚のラベル付き学習画像を扱いました。
+Technical skills	技術スキル
+Programming & data:	プログラミング・データ：
+Python, SQL, JavaScript, dataset preparation and text preprocessing	Python、SQL、JavaScript、データセット準備、テキスト前処理
+Machine learning:	機械学習：
+model training fundamentals, labeled datasets, model evaluation and benchmarking	モデル学習の基礎、ラベル付きデータセット、モデル評価、ベンチマーク
+Deep learning & applied AI:	深層学習・応用AI：
+Hugging Face Transformers, LayoutLMv3, OCR, Sentence Transformers, RAG, FAISS, BM25, cross-encoder reranking	Hugging Face Transformers、LayoutLMv3、OCR、Sentence Transformers、RAG、FAISS、BM25、クロスエンコーダーによる再順位付け
+Software engineering:	ソフトウェアエンジニアリング：
+FastAPI, REST APIs, React, Git/GitHub, Python virtual environments, testing and debugging	FastAPI、REST API、React、Git/GitHub、Python仮想環境、テストとデバッグ
+Skills to develop:	今後習得したいスキル：
+NumPy, pandas, scikit-learn, PyTorch, supervised and unsupervised learning, feature engineering, model validation, Docker, model deployment and MLOps.	NumPy、pandas、scikit-learn、PyTorch、教師あり・教師なし学習、特徴量エンジニアリング、モデル検証、Docker、モデルデプロイ、MLOps。
+Career focus	キャリア目標
+AI/ML engineering, applied machine learning, deep learning, and building reliable end-to-end AI systems, from data and model development to evaluation and deployment.	AI・機械学習エンジニアリング、応用機械学習、深層学習、データとモデル開発から評価、デプロイまで、信頼できるAIシステムの構築。
+Lucknow, India ·	インド・ラクナウ ·
+Filter projects	プロジェクトの絞り込み
+Milestones in security research, engineering, open source and education.	セキュリティ研究、開発、オープンソース、学業における主な実績。
+150+ responsible vulnerability disclosures	150件以上の責任ある脆弱性報告
+Independent security research since April 2022, including vulnerability assessment, technical reporting and responsible disclosure.	2022年4月から独立したセキュリティ研究に取り組み、脆弱性評価、技術報告、責任ある情報開示を実施。
+Security research	セキュリティ研究
+Hall of Fame recognitions	Hall of Fame 表彰
+Siemens (Radica Software), Hootsuite, Takealot, Philips and FilePreviews.	Siemens（Radica Software）、Hootsuite、Takealot、Philips、FilePreviews。
+Responsible disclosure	責任ある情報開示
+Bug bounty rewards	バグバウンティ報酬
+Papercut.com, Easybell.de and Xoxoday.com.	Papercut.com、Easybell.de、Xoxoday.com。
+Reward recognition	報酬・表彰
+National incident response teams	各国のセキュリティインシデント対応機関
+Reported vulnerabilities to CERT-In (India) and JPCERT/CC (Japan).	CERT-In（インド）およびJPCERT/CC（日本）に脆弱性を報告。
+Secure Notes API	セキュアなメモAPI
+Built and deployed a secure FastAPI backend with JWT authentication, PostgreSQL, Redis caching, Docker and API tests.	JWT認証、PostgreSQL、Redisキャッシュ、Docker、APIテストを備えたFastAPIバックエンドを開発・デプロイ。
+NiMARE open-source contribution	NiMAREへのオープンソース貢献
+Submitted PR #1252 to address issue #305, adding shape validation, masked-atlas handling and input-map preservation.	Issue #305に対応するPR #1252を提出し、形状検証、マスク付きアトラスの処理、入力マップの保持を追加。
+AI/ML and engineering	AI・機械学習と開発
+Open-source contributions	オープンソースへの貢献
+Cybersecurity and bug bounty	サイバーセキュリティとバグバウンティ
+NiMARE — MetaResult validation	NiMARE — MetaResultの検証
+Python · Research software · Testing	Python · 研究ソフトウェア · テスト

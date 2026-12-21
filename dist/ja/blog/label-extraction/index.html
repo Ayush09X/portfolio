@@ -1,0 +1,34 @@
+<!doctype html><html lang="ja" data-theme="dark"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="description" content="Ayush Singh — AI・機械学習エンジニア志望、インド・ラクナウ在住。"><meta name="theme-color" content="#000000"><title>商品ラベル情報抽出プロトタイプの開発 | Ayush Singh</title><link rel="icon" href="/favicon.svg"><script>(function () {
+  const key = 'portfolio-language';
+  const url = new URL(location.href);
+  const requested = url.searchParams.get('lang');
+  const isJapanese = url.pathname === '/ja' || url.pathname.startsWith('/ja/');
+  const current = isJapanese ? 'ja' : 'en';
+  const valid = value => value === 'en' || value === 'ja';
+  function stored() {
+    try { const value = localStorage.getItem(key); if (valid(value)) return value; } catch {}
+    try { const value = sessionStorage.getItem(key); if (valid(value)) return value; } catch {}
+  }
+  function save(value) {
+    try { localStorage.setItem(key, value); return true; } catch {}
+    try { sessionStorage.setItem(key, value); return true; } catch {}
+    return false;
+  }
+  function browserLanguage() {
+    const languages = navigator.languages && navigator.languages.length ? navigator.languages : [navigator.language];
+    return languages.map(value => String(value || '').toLowerCase().split('-')[0]).find(valid) || 'en';
+  }
+  let desired;
+  if (valid(requested)) {
+    desired = requested;
+    if (save(requested)) url.searchParams.delete('lang');
+  } else {
+    desired = isJapanese ? 'ja' : stored() || browserLanguage();
+  }
+  if (desired !== current) {
+    url.pathname = desired === 'ja' ? '/ja' + url.pathname : url.pathname.slice(3) || '/';
+    location.replace(url.href);
+  } else if (url.href !== location.href) {
+    try { history.replaceState(null, '', url.href); } catch {}
+  }
+})();</script><script>try{document.documentElement.dataset.theme=localStorage.getItem('portfolio-theme')||'dark'}catch{}</script><link rel="stylesheet" href="/style.css?v=portfolio5"></head><body><a class="skip-link" href="#main">本文へ移動</a><div class="shell"><header class="site-header"><div class="header-top"><a class="brand" href="/ja/"><span class="brand-mark" aria-hidden="true">AS</span> Ayush Singh</a><div class="header-tools"><div class="language-switch" aria-label="言語"><a href="/blog/label-extraction/?lang=en" lang="en">EN</a><span aria-hidden="true">/</span><a href="/ja/blog/label-extraction/?lang=ja" lang="ja" aria-current="true">日本語</a></div><button class="theme-toggle" aria-label="ライトモードに切り替え">☼</button></div></div><nav aria-label="メインナビゲーション"><ul class="nav"><li><a href="/ja/">ホーム</a></li><li><a href="/ja/projects/">プロジェクト</a></li><li><a href="/ja/achievements/">実績</a></li><li><a href="/ja/contributions/">オープンソース</a></li><li><a href="/ja/blog/" aria-current="page">ブログ</a></li><li><a href="/ja/resume/">履歴書</a></li><li><a href="/ja/contact/">お問い合わせ</a></li></ul></nav></header><main id="main" class=""><article class="article prose"><a class="breadcrumb" href="/ja/blog/">ブログへ戻る</a><h1>商品ラベル情報抽出プロトタイプの開発</h1><p class="meta">下書き · AI支援による記事</p><p class="lead">文字認識はラベルから有用な情報を抽出する工程の一部にすぎません。</p><h2>テキストから構造化フィールドへ</h2><p>OCRは画像をテキストへ変換できますが、商品包装のレイアウトは不規則で、近接した項目を取り違えることがあります。LayoutLMv3ではテキストとともに視覚・空間的な文脈をモデル化できます。</p><h2>小規模データセットの活用</h2><p>プロトタイプでは約100枚のラベル付き画像を使用しました。処理手順の実証には役立ちましたが、異なる商品カテゴリへの汎化性能を確かめるには不十分です。</p><h2>今後の課題</h2><p>より多様な事例、独立したテストデータ、項目ごとの抽出評価指標により、限界を定量化できると考えています。</p><p><a href="/ja/projects/label-scanner/">プロジェクト詳細</a></p></article></main><footer class="footer"><div class="position"><span>インド・ラクナウ</span><span aria-hidden="true">·</span><time id="clock" class="clock" aria-label="ラクナウの現地時刻"></time></div><div class="footer-links"><span class="visitor-counter"><span>ユニーク訪問者数</span>: <strong id="visitor-count" aria-live="polite">…</strong></span><span>© 2026 Ayush Singh</span></div></footer></div><script src="/script.js?v=portfolio3" defer></script></body></html>
